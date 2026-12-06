@@ -2,7 +2,7 @@ import { describe, test } from '@e2e-dev/web';
 import { expect } from 'e2e';
 
 describe('SEO Tests', () => {
-  test('Page Metadata', { requires: ['browser'] }, async ({ app, browser }) => {
+  test('Page Metadata', async ({ app, browser }) => {
     await app.open('/');
 
     expect(await browser.title()).toBe('Lumon Ipsum Generator | Severance-themed Lorem Ipsum Text');

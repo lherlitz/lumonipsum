@@ -2,7 +2,7 @@ import { describe, test } from '@e2e-dev/web';
 import { expect } from 'e2e';
 
 describe('Accessibility', () => {
-  test('Keyboard Navigation', { requires: ['browser'] }, async ({ app, screen, browser }) => {
+  test('Keyboard Navigation', async ({ app, screen, browser }) => {
     await app.open('/');
 
     const paragraphInput = screen.getByTestId('paragraphs-input');
@@ -48,7 +48,7 @@ describe('Accessibility', () => {
     await expect(screen.getByRole('button', 'Copy generated text to clipboard')).toBeVisible();
   });
 
-  test('Error Accessibility', { requires: ['browser'] }, async ({ app, screen, browser }) => {
+  test('Error Accessibility', async ({ app, screen, browser }) => {
     await app.open('/');
 
     const paragraphInput = screen.getByTestId('paragraphs-input');

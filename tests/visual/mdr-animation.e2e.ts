@@ -2,7 +2,7 @@ import { describe, test } from '@e2e-dev/web';
 import { expect } from 'e2e';
 
 describe('Visual Tests', () => {
-  test('MDR Numbers Animation', { requires: ['browser'] }, async ({ app, screen, browser }) => {
+  test('MDR Numbers Animation', async ({ app, screen, browser }) => {
     await app.open('/');
 
     const mdr = browser.locator('[data-testid="mdr-numbers"]');

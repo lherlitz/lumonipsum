@@ -2,7 +2,7 @@ import { describe, test } from '@e2e-dev/web';
 import { expect } from 'e2e';
 
 describe('Edge Cases', () => {
-  test('Browser Back Navigation', { requires: ['browser'] }, async ({ app, screen, browser }) => {
+  test('Browser Back Navigation', async ({ app, screen, browser }) => {
     await app.open('/');
 
     await screen.getByRole('button', 'Generate text').click();

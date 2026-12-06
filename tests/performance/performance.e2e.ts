@@ -2,7 +2,7 @@ import { describe, test } from '@e2e-dev/web';
 import { expect } from 'e2e';
 
 describe('Performance Tests', () => {
-  test('Initial Page Load Performance', { requires: ['browser'] }, async ({ app, browser }) => {
+  test('Initial Page Load Performance', async ({ app, browser }) => {
     await app.open('/');
 
     const timing = await browser.evaluate(() => {

@@ -3,7 +3,7 @@ import { expect } from 'e2e';
 import { blurParagraphInput } from '../utils/paragraph-input';
 
 describe('Core Functionality', () => {
-  test('Input Validation - Decimal Values', { requires: ['browser'] }, async ({ app, screen, browser }) => {
+  test('Input Validation - Decimal Values', async ({ app, screen, browser }) => {
     await app.open('/');
 
     const paragraphInput = screen.getByTestId('paragraphs-input');

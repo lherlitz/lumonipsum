@@ -5,7 +5,7 @@ import { blurParagraphInput } from '../utils/paragraph-input';
 const invalidMessage = 'Please enter a number between 1 and 10';
 
 describe('Core Functionality', () => {
-  test('Input Validation - Valid Values', { requires: ['browser'] }, async ({ app, screen, browser }) => {
+  test('Input Validation - Valid Values', async ({ app, screen, browser }) => {
     await app.open('/');
 
     const paragraphInput = screen.getByTestId('paragraphs-input');
@@ -33,7 +33,7 @@ describe('Core Functionality', () => {
     }
   });
 
-  test('Input State Synchronization', { requires: ['browser'] }, async ({ app, screen, browser }) => {
+  test('Input State Synchronization', async ({ app, screen, browser }) => {
     await app.open('/');
 
     const paragraphInput = screen.getByTestId('paragraphs-input');

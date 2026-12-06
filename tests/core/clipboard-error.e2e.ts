@@ -2,7 +2,7 @@ import { describe, test } from '@e2e-dev/web';
 import { expect } from 'e2e';
 
 describe('Core Functionality', () => {
-  test('Clipboard Error Handling', { requires: ['browser'] }, async ({ app, screen, browser }) => {
+  test('Clipboard Error Handling', async ({ app, screen, browser }) => {
     await app.open('/');
 
     await screen.getByRole('button', 'Generate text').click();

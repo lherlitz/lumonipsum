@@ -12,7 +12,7 @@ describe('Edge Cases', () => {
     await expect(screen.getByTestId('mdr-numbers')).toBeVisible();
   });
 
-  test('Page Refresh', { requires: ['browser'] }, async ({ app, screen, browser }) => {
+  test('Page Refresh', async ({ app, screen, browser }) => {
     await app.open('/');
 
     const paragraphInput = screen.getByTestId('paragraphs-input');
@@ -47,7 +47,7 @@ describe('Edge Cases', () => {
     await expect(screen.getByRole('main')).toBeVisible();
   });
 
-  test('Large Text Volume', { requires: ['browser'] }, async ({ app, agent, screen, browser }) => {
+  test('Large Text Volume', async ({ app, agent, screen, browser }) => {
     await installClipboard(browser);
     await app.open('/');
 

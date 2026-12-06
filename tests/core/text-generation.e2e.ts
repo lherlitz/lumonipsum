@@ -15,7 +15,7 @@ describe('Core Functionality', () => {
     await expect(screen.getByTestId('generated-paragraph')).toHaveCount(3);
   });
 
-  test('Generate Single Paragraph', { requires: ['browser'] }, async ({ app, screen, browser }) => {
+  test('Generate Single Paragraph', async ({ app, screen, browser }) => {
     await app.open('/');
 
     const paragraphInput = screen.getByTestId('paragraphs-input');
@@ -29,7 +29,7 @@ describe('Core Functionality', () => {
     await expect(screen.getByRole('button', 'Copy generated text to clipboard')).toBeVisible();
   });
 
-  test('Generate Maximum Paragraphs', { requires: ['browser'] }, async ({ app, screen, browser }) => {
+  test('Generate Maximum Paragraphs', async ({ app, screen, browser }) => {
     await app.open('/');
 
     const paragraphInput = screen.getByTestId('paragraphs-input');
@@ -61,7 +61,7 @@ describe('Core Functionality', () => {
     await expect(screen.getByRole('button', 'Copy generated text to clipboard')).toBeVisible();
   });
 
-  test('Copy Generated Text', { requires: ['browser'] }, async ({ app, screen, browser, agent }) => {
+  test('Copy Generated Text', async ({ app, screen, browser, agent }) => {
     await installClipboard(browser);
     await app.open('/');
 
