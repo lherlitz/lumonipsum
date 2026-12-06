@@ -2,7 +2,7 @@ import { describe, test } from '@e2e-dev/web';
 import { expect } from 'e2e';
 
 describe('Visual Tests', () => {
-  test('Terminal Aesthetic', { requires: ['browser'] }, async ({ app, screen, browser }) => {
+  test('Terminal Aesthetic', async ({ app, screen, browser }) => {
     await app.open('/');
 
     await expect(screen.getByRole('main')).toBeVisible();
@@ -24,7 +24,7 @@ describe('Visual Tests', () => {
     await expect(browser.locator('[class*="animate-pulse"]')).toHaveCount(2);
   });
 
-  test('Mobile Responsive Layout', { requires: ['browser'] }, async ({ app, screen, browser }) => {
+  test('Mobile Responsive Layout', async ({ app, screen, browser }) => {
     await browser.setViewport({ width: 375, height: 667 });
     await app.open('/');
 
@@ -39,7 +39,7 @@ describe('Visual Tests', () => {
     expect(widths.body).toBeLessThanOrEqual(widths.viewport + 1);
   });
 
-  test('Tablet Responsive Layout', { requires: ['browser'] }, async ({ app, screen, browser }) => {
+  test('Tablet Responsive Layout', async ({ app, screen, browser }) => {
     await browser.setViewport({ width: 768, height: 1024 });
     await app.open('/');
 
@@ -47,7 +47,7 @@ describe('Visual Tests', () => {
     await expect(screen.getByTestId('generate-button')).toBeVisible();
   });
 
-  test('Desktop Responsive Layout', { requires: ['browser'] }, async ({ app, screen, browser }) => {
+  test('Desktop Responsive Layout', async ({ app, screen, browser }) => {
     await browser.setViewport({ width: 1280, height: 800 });
     await app.open('/');
 

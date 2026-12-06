@@ -3,7 +3,7 @@ import { expect } from 'e2e';
 import { blurParagraphInput } from '../utils/paragraph-input';
 
 describe('Text Generation Tests', () => {
-  test('Generate Exactly One Paragraph', { requires: ['browser'] }, async ({ app, screen, browser }) => {
+  test('Generate Exactly One Paragraph', async ({ app, screen, browser }) => {
     await app.open('/');
 
     await screen.getByTestId('paragraphs-input').fill('1');
@@ -69,7 +69,7 @@ describe('Text Generation Tests', () => {
     expect(first).not.toEqual(second);
   });
 
-  test('Paragraph Count Clamping', { requires: ['browser'] }, async ({ app, screen, browser }) => {
+  test('Paragraph Count Clamping', async ({ app, screen, browser }) => {
     await app.open('/');
 
     const paragraphInput = screen.getByTestId('paragraphs-input');
